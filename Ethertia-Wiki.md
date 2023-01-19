@@ -1,4 +1,5 @@
 
+欢迎来到这个完全公开，可自由编辑点Wiki - Ethertia Wiki。这里致力于收集一切和 Ethertia 有关的信息。
 
 ## About *Ethertia* | 关于
 
@@ -10,10 +11,31 @@ Ethertia 的PC版的公开售价为 €1.10 (US$1.19, CN$8.01)。在玩家购买
 
 ## Play it! | 开始游戏
 
+### PC版 0.0.3
+- Windows
+- Darwin
+- Linux
+
+## 袖珍版
+- Android
+- iOS
+
 ## Gameplay | 游戏内容
 
 ## Useful pages | 常用页面
 
+- 物质 Materials
+- 物品 Items
+- 生物群系 Biomes
+- 实体与生物 Entity
+- Mod
+- 资源包 Resourcepack
+
 ## News and events | 新闻与事件
 
 ## Developments | 开发
+
+- Mod
+- Dedicated Server
+- Bug Tracker
+

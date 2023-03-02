@@ -1,5 +1,6 @@
 Welcome to Ethertia Development Documentation.
 
+- [Getting Started & Build](.)
 1. Project Files Structure
 2. Program Structure
 3. Rendering (OpenGL)
@@ -32,3 +33,20 @@ Welcome to Ethertia Development Documentation.
 
 Basically there are 3 directories here: `lib/`, `run/` and `src/`, which are external libraries, runtime working directory, and source code.
 
+# Program Structure
+
+The Enterance is `ethertia/Ethertia.cpp`'s main(), as you can see, the top (highest) level flow is:
+
+```cpp
+void Ethertia::run() 
+{
+    start();
+
+    while (Running)
+    {
+        runMainLoop();
+    }
+
+    destroy();
+}
+```

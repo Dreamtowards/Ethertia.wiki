@@ -12,20 +12,20 @@ Welcome to Ethertia Development Documentation.
 
 ## Project Files Structure
 
-- `lib/` _libraries._
-- `run/`
-  - `assets/` _default assets_
-  - `bin/` _binaries. shared-library, executable._
-    - `darwin-x64/`
-    - `windows-x64/`
-    - `windows-arm64/` 
-  - `logs/` 
-  - `mods/`
-  - `saves/` _worlds / saves_
-  - `screenshots/`
-  - `settings.json` _(client) settings_
-  - `server.json` _dedicated server settings_
-- `src/` _c++ sources & headers._
-- `CMakeLists.txt`
-- `README.md`
-...
+> - `lib/` _libraries._
+> - `run/` _runtime working directory_
+>   - `assets/` _default assets_
+>   - `bin/` _binaries. shared-library, executable._
+>     - `darwin-x64/`
+>     - `windows-x64/`
+>     - `windows-arm64/` 
+>   - `logs/` 
+>   - `mods/`
+>   - `saves/` _worlds / saves_
+>   - `screenshots/`
+>   - `settings.json` _(client) settings_
+>   - `server.json` _dedicated server settings_
+> - `src/` _c++ sources & headers._
+> - `CMakeLists.txt`
+> - `README.md`
+> ...

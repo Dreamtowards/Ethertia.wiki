@@ -10,7 +10,7 @@ Welcome to Ethertia Development Documentation.
 8. GUI
 
 
-## Project Files Structure
+# Project Files Structure
 
 > - `lib/` _libraries._
 > - `run/` _runtime working directory_
@@ -29,3 +29,6 @@ Welcome to Ethertia Development Documentation.
 > - `CMakeLists.txt`
 > - `README.md`
 > ...
+
+Basically there are 3 directories here: `lib/`, `run/` and `src/`, which are external libraries, runtime working directory, and source code.
+

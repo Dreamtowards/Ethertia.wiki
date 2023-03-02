@@ -14,18 +14,18 @@ Welcome to Ethertia Development Documentation.
 
 - `lib/` _libraries._
 - `run/`
-  - assets/            # default assets
-  - bin/               # binaries. shared-library, executable.
-    - darwin-x64/
-    - windows-x64/
-    - windows-arm64/ 
-  - logs/ 
-  - mods/
-  - saves/             # worlds / saves
-  - screenshots/
-  - settings.json      # (client) settings
-  - server.json        # dedicated server settings
-- src/                 # c++ sources & headers.
-- CMakeLists.txt
-- README.md
+  - `assets/` _default assets_
+  - `bin/` _binaries. shared-library, executable._
+    - `darwin-x64/`
+    - `windows-x64/`
+    - `windows-arm64/` 
+  - `logs/` 
+  - `mods/`
+  - `saves/` _worlds / saves_
+  - `screenshots/`
+  - `settings.json` _(client) settings_
+  - `server.json` _dedicated server settings_
+- `src/` _c++ sources & headers._
+- `CMakeLists.txt`
+- `README.md`
 ...

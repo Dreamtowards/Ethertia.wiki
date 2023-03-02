@@ -12,14 +12,8 @@ Welcome to Ethertia Development Documentation.
 
 ## Project Files Structure
 
-工程文件结构
-```
-- lib/                 # libraries.
-  - bullet3
-  - glm
-  - fastnoise2
-  - ...
-- run/
+- `lib/` _libraries._
+- `run/`
   - assets/            # default assets
   - bin/               # binaries. shared-library, executable.
     - darwin-x64/
@@ -35,4 +29,3 @@ Welcome to Ethertia Development Documentation.
 - CMakeLists.txt
 - README.md
 ...
-```

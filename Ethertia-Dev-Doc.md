@@ -35,14 +35,14 @@ Basically there are 3 directories here: `lib/`, `run/` and `src/`, which are ext
 
 # Program Structure
 
-The Enterance is `ethertia/Ethertia.cpp`'s main(), as you can see, the top (highest) level flow is:
+The program enterance is in the `ethertia/Ethertia.cpp`'s main() function, as you can see, the top (highest) level flow is:
 
 ```cpp
 void Ethertia::run() 
 {
     start();
 
-    while (Running)
+    while (m_Running)
     {
         runMainLoop();
     }
@@ -50,3 +50,5 @@ void Ethertia::run()
     destroy();
 }
 ```
+
+`start()` _Initializes_ the system, `runMainLoop()` keep updating every frame (main thread), at the end `destroy()` is called for system clean up (when system shotdown).
